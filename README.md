@@ -1,6 +1,6 @@
 # Todo DevOps
 
-Cette application est un projet d’apprentissage DevOps.
+Cette application est utilisée pour découvrir Git, DevOps et les bonnes pratiques de collaboration.
 
 ## Objectif
 
